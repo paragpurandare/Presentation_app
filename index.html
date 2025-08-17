@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Driven Energy Optimization in Smart Manufacturing - INDISCON 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <button id="printPdfBtn" style="position:fixed; right:20px; top:15px; z-index:2001; background:#1fb8cd; color:#fff; border:none; border-radius:6px; padding:8px 18px; font-size:1em; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,0.08);">Print as PDF</button>
+    <div class="presentation-container">
+        <!-- Navigation -->
+        <nav class="slide-nav">
+            <div class="nav-controls">
+                <button class="nav-btn prev-btn" id="prevBtn">← Previous</button>
+                <span class="slide-counter" id="slideCounter">1 / 10</span>
+                <button class="nav-btn next-btn" id="nextBtn">Next →</button>
+            </div>
+        </nav>
+
+        <!-- Slide 1: Title Slide -->
+        <div class="slide active" id="slide-1">
+            <div class="slide-content title-slide">
+                <h1 class="main-title">AI-Driven Energy Optimization in Smart Manufacturing</h1>
+                <h2 class="subtitle">A Comprehensive Machine Learning Framework</h2>
+                
+                <div class="authors-section">
+                    <h3>Authors</h3>
+                    <div class="authors">
+                        <span>Sanika Patankar</span>
+                        <span>Parag Purandare</span>
+                        <span>Kundan Rajput</span>
+                    </div>
+                </div>
+
+                <div class="affiliation">
+                    <p>Department of Instrumentation and Control Engineering</p>
+                    <p>Vishwakarma Institute of Technology, Pune, India</p>
+                </div>
+
+                <div class="conference-info">
+                    <h3>IEEE INDISCON 2025</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Problem Statement -->
+        <div class="slide" id="slide-2">
+            <div class="slide-content">
+                <h1>Problem Statement</h1>
+                <div class="problem-grid">
+                    <div class="problem-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">1/3</span>
+                            <span class="stat-label">of global energy consumed by manufacturing</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">$2.3T</span>
+                            <span class="stat-label">Annual manufacturing energy cost</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">$1,200</span>
+                            <span class="stat-label">Lost per minute of delay in optimization</span>
+                        </div>
+                    </div>
+                    <div class="challenges">
+                        <h3>Key Challenges</h3>
+                        <ul>
+                            <li>Hard to predict energy consumption due to complex factors</li>
+                            <li>Difficult to spot energy waste in real-time</li>
+                            <li>Challenge converting insights into actionable decisions</li>
+                            <li>Traditional Energy Management: React → Monitor → Manual Adjust</li>
+                            <li>Our Vision: Predict → Prescribe → Autonomously Optimize</li>
+                        </ul>
+                        <div style="margin-top:16px; font-style:italic; color:var(--color-error);">
+                            Gap: How do we move from human-dependent recommendations to AI-driven autonomous actions?
+                        </div>
+                        <div style="margin-top:12px; color:var(--color-primary); font-weight:500;">
+                            "Every minute of delay in energy optimization costs manufacturers $1,200 globally - our framework reduces this to near-zero response time."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Literature Gap Analysis -->
+        <div class="slide" id="slide-3">
+            <div class="slide-content">
+                <h1>Literature Gap Analysis</h1>
+                <div class="literature-table">
+                    <div class="lit-header">
+                        <div>Author</div>
+                        <div>Contribution</div>
+                        <div>Limitation</div>
+                    </div>
+                    <div class="lit-row">
+                        <div class="author">Zhao et al.</div>
+                        <div class="contribution">SVR-based energy prediction</div>
+                        <div class="limitation">No prescriptive components for decision making</div>
+                    </div>
+                    <div class="lit-row">
+                        <div class="author">Wang & Li</div>
+                        <div class="contribution">Deep learning framework with RNNs</div>
+                        <div class="limitation">No consideration for industrial interpretability</div>
+                    </div>
+                    <div class="lit-row">
+                        <div class="author">Grolinger et al.</div>
+                        <div class="contribution">Combined forecasting + optimization</div>
+                        <div class="limitation">Rule-based recommendations only</div>
+                    </div>
+                </div>
+                <div class="our-innovation">
+                    <h3>Our Innovation</h3>
+                    <p class="innovation-text">
+                        <b>Literature Focus → Our Innovation → Future Vision</b><br>
+                        Prediction Only → Prediction + Prescription → Autonomous Actions<br>
+                        Rule-based → LLM-based → Agentic AI<br>
+                        Single Objective → Multi-objective → Human-AI Collaboration<br>
+                        <br>
+                        <b>First comprehensive framework combining ML prediction + GenAI insights + Autonomous agent actions with RAG enhancement</b>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Proposed System Architecture -->
+        <div class="slide" id="slide-4">
+            <div class="slide-content">
+                <h1>Proposed System Architecture</h1>
+                <div class="architecture-diagram">
+                    <div class="arch-layer" data-layer="data">
+                        <h3>Data Layer</h3>
+                        <div class="components">
+                            <span>Machine ID</span>
+                            <span>Production Quantity</span>
+                            <span>Available Time</span>
+                            <span>Electricity Consumption</span>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer" data-layer="processing">
+                        <h3>Processing Layer</h3>
+                        <div class="components">
+                            <span>Data Preprocessing</span>
+                            <span>Feature Engineering</span>
+                            <span>ML Models (XGBoost)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer" data-layer="intelligence">
+                        <h3>Intelligence Layer</h3>
+                        <div class="components">
+                            <span>GenAI Insights</span>
+                            <span>RAG System</span>
+                            <span>Autonomous Agents</span>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer" data-layer="interface">
+                        <h3>Interface Layer</h3>
+                        <div class="components">
+                            <span>React Frontend</span>
+                            <span>Real-time Monitoring</span>
+                            <span>Decision Dashboard</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Methodology & Implementation -->
+        <div class="slide" id="slide-5">
+            <div class="slide-content">
+                <h1>Methodology & Implementation</h1>
+                <div class="methodology-flow">
+                    <div class="method-step">
+                        <div class="step-number">1</div>
+                        <h3>Data Collection</h3>
+                        <p>6,300 manufacturing records with energy consumption patterns</p>
+                    </div>
+                    
+                    <div class="method-step">
+                        <div class="step-number">2</div>
+                        <h3>Feature Engineering</h3>
+                        <p>Energy per Item, Utilization, Temporal patterns</p>
+                    </div>
+                    
+                    <div class="method-step">
+                        <div class="step-number">3</div>
+                        <h3>Model Training</h3>
+                        <p>XGBoost with hyperparameter optimization</p>
+                    </div>
+                    
+                    <div class="method-step">
+                        <div class="step-number">4</div>
+                        <h3>LLM Integration</h3>
+                        <p>LangGraph for intelligent recommendations</p>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3>Technology Stack</h3>
+                    <div class="tech-items">
+                        <span class="tech-item">Python + FastAPI</span>
+                        <span class="tech-item">PostgreSQL</span>
+                        <span class="tech-item">XGBoost + Scikit-learn</span>
+                        <span class="tech-item">LangGraph LLM</span>
+                        <span class="tech-item">React + Chart.js</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Results & Performance -->
+        <div class="slide" id="slide-6">
+            <div class="slide-content">
+                <h1>Results & Performance</h1>
+                <div class="results-container">
+                    <div class="key-results">
+                        <div class="result-item highlight">
+                            <span class="result-number">98.2%</span>
+                            <span class="result-label">R² Score (XGBoost)</span>
+                        </div>
+                        <div class="result-item highlight">
+                            <span class="result-number">15%</span>
+                            <span class="result-label">Energy Savings Achieved</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-number">Real-time</span>
+                            <span class="result-label">FastAPI Deployment Ready</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-number">"Energy per item"</span>
+                            <span class="result-label">Most Critical Predictor</span>
+                        </div>
+                    </div>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="performanceChart"></canvas>
+                    </div>
+                    <div class="model-comparison">
+                        <h3>Model Comparison</h3>
+                        <div class="comparison-table">
+                            <div class="comp-header">
+                                <div>Model</div>
+                                <div>MAE</div>
+                                <div>RMSE</div>
+                                <div>R² Score</div>
+                            </div>
+                            <div class="comp-row best">
+                                <div>XGBoost</div>
+                                <div>26</div>
+                                <div>32</div>
+                                <div>0.982</div>
+                            </div>
+                            <div class="comp-row">
+                                <div>Random Forest</div>
+                                <div>0.431</div>
+                                <div>0.512</div>
+                                <div>0.851</div>
+                            </div>
+                            <div class="comp-row">
+                                <div>LSTM</div>
+                                <div>0.487</div>
+                                <div>0.563</div>
+                                <div>0.823</div>
+                            </div>
+                            <div class="comp-row">
+                                <div>Linear Regression</div>
+                                <div>0.612</div>
+                                <div>0.701</div>
+                                <div>0.712</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Future Scope -->
+        <div class="slide" id="slide-7">
+            <div class="slide-content">
+                <h1>Future Scope: Agentic AI Enhancement</h1>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 1: Current (Completed)</h3>
+                            <p>ML prediction + LLM recommendations</p>
+                            <span class="impact">Impact: 15% energy savings</span>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item upcoming">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 2: Agentic AI with RAG (6-12 months)</h3>
+                            <p>Autonomous agents with retrieval-augmented generation</p>
+                            <span class="impact">Impact: 25% energy savings + autonomous actions</span>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item future">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Phase 3: Multi-Agent Industry 5.0 (12-24 months)</h3>
+                            <p>Human-AI collaboration with multi-agent coordination</p>
+                            <span class="impact">Impact: 40% energy savings + human-AI synergy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Practical Implementation Examples -->
+        <div class="slide" id="slide-8">
+            <div class="slide-content">
+                <h1>Practical Implementation Examples</h1>
+                <div class="example-scenarios" style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 18px; justify-content: center; align-items: stretch;">
+                    <div class="scenario-card" style="flex: 1 1 300px; min-width: 260px; max-width: 340px; min-height: 320px;">
+                        <h3>Scenario 1: RAG-Enhanced Decision Making</h3>
+                        <ul style="margin:0 0 8px 0; padding-left:18px;">
+                            <li><b>Current:</b> LLM suggests maintenance for 150kWh spike (expected: 120kWh)</li>
+                            <li><b>Enhanced:</b> RAG finds similar spike (belt wear), recommends replacement in 2 weeks</li>
+                            <li><b>Action:</b> Agent schedules maintenance in next low-production window</li>
+                        </ul>
+                    </div>
+                    <div class="scenario-card" style="flex: 1 1 300px; min-width: 260px; max-width: 340px; min-height: 320px;">
+                        <h3>Scenario 2: Multi-Objective Optimization</h3>
+                        <ul style="margin:0 0 8px 0; padding-left:18px;">
+                            <li><b>Current:</b> Human must choose between speed, cost, deadlines (rush order, high energy cost)</li>
+                            <li><b>Agentic:</b> Agent compares 3 options, picks lowest penalty ($50, delays non-rush orders)</li>
+                            <li><b>Result:</b> $450 saved, supervisor notified, full audit trail</li>
+                        </ul>
+                    </div>
+                    <div class="scenario-card" style="flex: 1 1 300px; min-width: 260px; max-width: 340px; min-height: 320px;">
+                        <h3>Scenario 3: Peak Pricing Response (Multi-Agent)</h3>
+                        <ul style="margin:0 0 8px 0; padding-left:18px;">
+                            <li><b>Current:</b> Human manually adjusts schedule for peak pricing</li>
+                            <li><b>Enhanced:</b> Agents coordinate: Line3 delays, L2-Filler reduces speed, supervisor approves</li>
+                            <li><b>Result:</b> 30% cost reduction during peak hours</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Conclusions & Impact -->
+        <div class="slide" id="slide-9">
+            <div class="slide-content">
+                <h1>Conclusions & Impact</h1>
+                <div class="future-vision">
+                    <h3>Vision for Manufacturing</h3>
+                    <p class="vision-text">Autonomous, intelligent manufacturing systems that continuously optimize energy usage while maintaining human oversight and control.</p>
+                    <ul style="text-align:left; max-width:700px; margin:0 auto; color:white;">
+                        <li>2025: Foundation (Your Paper) ✓</li>
+                        <li>2025-26: Agentic Enhancement (RAG + Agents, 25% savings)</li>
+                        <li>2026-27: Multi-Agent Deployment (30-40% savings, human-AI collaboration)</li>
+                        <li>2027+: Industry 5.0 Implementation (autonomous, collaborative factories)</li>
+                    </ul>
+                    <div style="margin-top:16px; font-size:1.1em; color:#fff;">
+                        <b>"We've built the neural system—proven prediction accuracy and LLM integration. Now we're adding the autonomous nervous system—agents that can act on those insights instantly. This isn't just energy optimization; it's the blueprint for Industry 5.0 manufacturing."</b>
+                    </div>
+                </div>
+                <div class="conclusions-grid" style="overflow-x:auto; white-space:nowrap; display:flex; gap:24px;">
+                    <div class="conclusion-section" style="min-width:260px; max-width:340px; white-space:normal; word-break:break-word;">
+                        <h3>Technical Achievements</h3>
+                        <ul>
+                            <li>98.2% prediction accuracy with XGBoost</li>
+                            <li>15% energy savings in current implementation</li>
+                            <li>Real-time decision support system</li>
+                            <li>Scalable ML pipeline architecture</li>
+                        </ul>
+                    </div>
+                    <div class="conclusion-section" style="min-width:260px; max-width:340px; white-space:normal; word-break:break-word;">
+                        <h3>Business Impact</h3>
+                        <ul>
+                            <li>Significant reduction in operational costs</li>
+                            <li>Enhanced sustainability metrics</li>
+                            <li>Improved production efficiency</li>
+                            <li>Competitive advantage through AI adoption</li>
+                        </ul>
+                    </div>
+                    <div class="conclusion-section" style="min-width:260px; max-width:340px; white-space:normal; word-break:break-word;">
+                        <h3>Research Contribution</h3>
+                        <ul>
+                            <li>Novel integration of ML + GenAI + Autonomous agents</li>
+                            <li>Comprehensive framework for manufacturing optimization</li>
+                            <li>Roadmap for Industry 5.0 implementation</li>
+                            <li>Practical approach to human-AI collaboration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Q&A Preparation -->
+        <div class="slide" id="slide-10">
+            <div class="slide-content qna-slide">
+                <h1>Questions & Discussion</h1>
+                
+                <div class="qna-prep">
+                    <div class="potential-questions">
+                        <h3>Anticipated Questions</h3>
+                        <div class="question-item">
+                            <strong>Q:</strong> How does your approach differ from traditional energy management systems?
+                            <p><strong>A:</strong> We integrate predictive ML with autonomous AI agents, enabling real-time optimization rather than reactive management.</p>
+                        </div>
+                        
+                        <div class="question-item">
+                            <strong>Q:</strong> What are the challenges in implementing RAG for manufacturing?
+                            <p><strong>A:</strong> Domain-specific knowledge bases, real-time retrieval speed, and ensuring agent decisions align with safety protocols.</p>
+                        </div>
+                        
+                        <div class="question-item">
+                            <strong>Q:</strong> How do you ensure human oversight in autonomous systems?
+                            <p><strong>A:</strong> Multi-level approval systems, explainable AI decisions, and human-in-the-loop critical decisions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h3>Thank You!</h3>
+                        <div class="contact-details">
+                            <p>Sanika Patankar, Parag Purandare, Kundan Rajput</p>
+                            <p>Vishwakarma Institute of Technology, Pune</p>
+                            <p>IEEE INDISCON 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <style>
+    @media print {
+        /* Force page break before Research Contribution card */
+        .conclusion-section:last-child {
+            page-break-before: always !important;
+        }
+        /* Remove all flex/grid and force block display for print */
+        .conclusions-grid, .conclusion-section {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+            margin: 0 0 24px 0 !important;
+            padding: 0 !important;
+            background: none !important;
+            border: none !important;
+            box-shadow: none !important;
+        }
+        .conclusion-section * {
+            display: block !important;
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
+            height: auto !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            overflow: visible !important;
+            background: none !important;
+            border: none !important;
+            box-shadow: none !important;
+        }
+    }
+            /* Hide scrollbar until scrolling (Webkit browsers) */
+            .slide-content::-webkit-scrollbar {
+                width: 8px;
+                background: transparent;
+            }
+            .slide-content:hover::-webkit-scrollbar-thumb {
+                background: rgba(30,58,138,0.15);
+                border-radius: 8px;
+            }
+            .slide-content::-webkit-scrollbar-thumb {
+                background: transparent;
+            }
+            /* Firefox */
+            .slide-content {
+                scrollbar-width: thin;
+                scrollbar-color: rgba(30,58,138,0.15) transparent;
+            }
+            .slide-content:not(:hover) {
+                scrollbar-color: transparent transparent;
+            }
+        </style>
+    <script src="app.js"></script>
+    <style>
+    @media print {
+        body, html {
+            background: #fff !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        #printPdfBtn, .slide-nav, .navbar {
+            display: none !important;
+        }
+        .slide {
+            display: block !important;
+            page-break-after: always !important;
+            background: #fff !important;
+            box-shadow: none !important;
+            width: 100vw !important;
+            min-height: 100vh !important;
+            max-width: 100vw !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            position: static !important;
+        }
+        .presentation-container {
+            width: 100vw !important;
+            min-height: 100vh !important;
+            background: #fff !important;
+            box-shadow: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        /* Stack conclusion cards vertically for print to avoid cut-off */
+        .conclusions-grid {
+            display: block !important;
+        }
+        .conclusion-section {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            margin-bottom: 24px !important;
+            page-break-inside: avoid !important;
+        }
+    }
+    </style>
+    <script>
+        document.getElementById("printPdfBtn").addEventListener("click", function() {
+            // Show all slides for print
+            const slides = document.querySelectorAll('.slide');
+            const originalActive = document.querySelector('.slide.active');
+            slides.forEach(slide => slide.classList.add('active'));
+            setTimeout(() => {
+                window.print();
+                // Restore slide state after print
+                setTimeout(() => {
+                    slides.forEach(slide => slide.classList.remove('active'));
+                    if (originalActive) originalActive.classList.add('active');
+                }, 500);
+            }, 100);
+        });
+    </script>
+</body>
+</html>
